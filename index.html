@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f4ecdf">
+<title>逃出桃花坞</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div class="phone" id="phone">
+    <header class="hud" id="hud">
+      <div class="hud-row">
+        <div class="hud-title" id="hud-title">桃花坞</div>
+        <div class="hud-tools">
+          <button class="hud-btn" id="btn-gallery" type="button">图鉴</button>
+          <button class="hud-btn" id="btn-menu" type="button">设置</button>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+    </header>
+
+    <main class="screen" id="screen-hub"></main>
+
+    <section class="screen hidden" id="screen-day">
+      <div class="scene" id="scene">
+        <div class="scene-photo" id="scene-photo"></div>
+        <div class="scene-art" id="scene-art"></div>
+        <div class="grain"></div>
+        <div class="vignette"></div>
+        <div class="phase-chip" id="phase-chip"></div>
+        <div class="playfield" id="playfield"></div>
+      </div>
+      <div class="day-intro" id="day-intro">
+        <div class="di-day"></div>
+        <div class="di-title"></div>
+        <div class="di-sub"></div>
+      </div>
+      <div class="reaction" id="reaction">
+        <img id="reaction-img" alt="">
+        <div class="reaction-cap" id="reaction-cap"></div>
+      </div>
+      <button class="leave-btn" id="leave-day" type="button" aria-label="离开">×</button>
+      <button class="stills-btn" id="day-stills" type="button">剧照</button>
+      <div class="dialog" id="dialog">
+        <div class="dialog-name" id="dialog-name"></div>
+        <p class="dialog-text" id="dialog-text"></p>
+        <div class="dialog-next" id="dialog-next">轻触继续</div>
+        <div class="choices" id="choices"></div>
+      </div>
+    </section>
+
+    <section class="screen hidden" id="screen-gallery"></section>
+
+    <div class="modal hidden" id="modal"></div>
+    <div class="stills hidden" id="stills"></div>
+    <div class="toast-wrap" id="toast-wrap"></div>
+  </div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/games.js"></script>
+<script src="js/days.js"></script>
+</body>
+</html>
